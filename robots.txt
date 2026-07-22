@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /assets/js/
+Disallow: /README.md
+
+Sitemap: https://www.bidbridgeconsulting.in/sitemap.xml
